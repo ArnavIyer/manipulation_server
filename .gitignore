@@ -1,0 +1,30 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets & training outputs / checkpoints
+first_dataset/
+outputs/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Rollout runtime logs & emergency stop trigger
+rollout/logs/
+*.jsonl
+STOP
+
+# OS & editor artifacts
+.DS_Store
+*.swp
+*.swo
